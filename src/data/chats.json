@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "user": "Alice",
+    "message": "Hello",
+    "timestamp": "2026-05-20"
+  },
+  {
+    "id": 2,
+    "user": "Bob",
+    "message": "Hi there",
+    "timestamp": "2026-05-20"
+  },
+  {
+    "id": 3,
+    "user": "Alice",
+    "message": "Redux Toolkit is awesome",
+    "timestamp": "2026-05-21"
+  },
+  {
+    "id": 4,
+    "user": "Charlie",
+    "message": "Learning charts",
+    "timestamp": "2026-05-21"
+  },
+  {
+    "id": 5,
+    "user": "Bob",
+    "message": "Dashboard project",
+    "timestamp": "2026-05-22"
+  },
+  {
+    "id": 6,
+    "user": "Alice",
+    "message": "Frontend analytics",
+    "timestamp": "2026-05-22"
+  }
+]
